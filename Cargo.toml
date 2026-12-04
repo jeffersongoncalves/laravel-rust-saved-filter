@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-saved-filter"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Saved table views (filters, sort, search, columns) per user, tenant and table for Laravel for Rust"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-saved-filter"
+keywords = ["laravel", "filters", "table", "views"]
+
+[dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
