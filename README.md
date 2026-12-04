@@ -2,6 +2,10 @@
 
 # Laravel Rust Saved Filter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-saved-filter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-saved-filter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-saved-filter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-saved-filter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-saved-filter?style=flat-square)](LICENSE.md)
+
 Saved table views for [Laravel for Rust](https://laravel.com/rust). A view stores:
 
 - filters, sort, search and column searches
