@@ -501,10 +501,11 @@ pub struct SavedFilterServiceProvider;
 
 impl ServiceProvider for SavedFilterServiceProvider {
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.commands().add::<ExportCommand>();
         app.commands().add::<ImportCommand>();
         app.commands().add::<PruneCommand>();
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
