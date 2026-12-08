@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-saved-filter"
+name = "jeffersongoncalves-laravel-rust-saved-filter"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Saved table views (filters, sort, search, columns) per user, tena
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-saved-filter"
 keywords = ["laravel", "filters", "table", "views"]
+
+[lib]
+name = "laravel_rust_saved_filter"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }

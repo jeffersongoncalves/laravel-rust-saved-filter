@@ -28,7 +28,7 @@ Rust port of [jeffersongoncalves/laravel-saved-filter](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-saved-filter = "0.2"
+jeffersongoncalves-laravel-rust-saved-filter = "0.2"
 ```
 
 ```rust
